@@ -1,5 +1,7 @@
 # kyb-normalizer
 
+[![ci](https://github.com/saichaithanya0705/kyb-normalizer/actions/workflows/ci.yml/badge.svg)](https://github.com/saichaithanya0705/kyb-normalizer/actions/workflows/ci.yml)
+
 A small FastAPI service that runs one KYB (know-your-business) check across
 several data vendors, maps their very different responses into **one business
 profile with per-field provenance**, flags where the vendors disagree, and
