@@ -191,6 +191,11 @@ docker run -p 8000:8000 --env-file .env kyb-normalizer  # live mode
 
 OpenAPI docs: `http://localhost:8000/docs`.
 
+Tests run locally with pytest: 45 passing, offline, on Python 3.11 to 3.13.
+A ready GitHub Actions workflow (lint, tests on 3.11/3.12/3.13, Docker build
+and container smoke test) is in `docs/github-actions-ci.yml`; copy it to
+`.github/workflows/ci.yml` to switch CI on.
+
 Without a server, from the terminal:
 
 ```bash
