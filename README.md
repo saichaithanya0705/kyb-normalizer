@@ -86,6 +86,7 @@ flowchart LR
 through an `httpx` transport, so the *same adapter code* runs offline and the
 tests are meaningful. `KYB_MODE=live` makes real calls; set the keys in `.env`
 (see `.env.example`). A vendor without a key reports `skipped`, it does not fail.
+`KYB_VENDORS` limits which vendors run, e.g. `KYB_VENDORS=gleif` for a keyless live check.
 
 ## Sample scenarios (synthetic)
 
@@ -155,8 +156,9 @@ kyb/
   orchestrator.py     two-stage fan-out, timeouts, retries, partial results
   fixtures.py         offline vendor simulator (httpx transport)
   main.py             FastAPI app
+  cli.py              run one check from the terminal, no server
 fixtures/             synthetic responses in each vendor's documented shape
-tests/                39 tests: mappings, merge, risk, orchestration, API
+tests/                45 tests: mappings, merge, risk, orchestration, API
 docs/WALKTHROUGH.md   design notes, trade-offs, likely questions
 ```
 
@@ -164,7 +166,7 @@ docs/WALKTHROUGH.md   design notes, trade-offs, likely questions
 
 ```bash
 pip install -e ".[dev]"
-pytest -q                      # 39 tests, offline
+pytest -q                      # 45 tests, offline
 ruff check . && ruff format --check .
 
 docker build -t kyb-normalizer .
@@ -173,6 +175,18 @@ docker run -p 8000:8000 --env-file .env kyb-normalizer  # live mode
 ```
 
 OpenAPI docs: `http://localhost:8000/docs`.
+
+Without a server, from the terminal:
+
+```bash
+python -m kyb.cli --name "Borealis Trade Solutions" --country GB          # sample data
+python -m kyb.cli --reg 00445790 --country GB --live --vendors gleif      # real GLEIF, no key
+python -m kyb.cli --reg 00445790 --country GB --live --vendors gleif --show-raw
+```
+
+`KYB_VENDORS=gleif` (or `--vendors gleif`) runs only the named vendors. A
+check that skips sanctions screening is always reported `complete: false` and
+never `low`. Step-by-step Windows instructions: `docs/RUN_LOCALLY_WINDOWS.md`.
 
 ## Adding a vendor
 

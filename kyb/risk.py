@@ -127,18 +127,24 @@ def assess(
 
     # 6. Completeness
     complete = True
-    for v in vendors:
-        if v.vendor in REQUIRED_STAGES and v.status in (VendorStatus.failed, VendorStatus.skipped):
-            complete = False
-            reasons.append(
-                RiskReason(
-                    code="incomplete",
-                    points=0,
-                    detail=f"{REQUIRED_STAGES[v.vendor]} did not run ({v.status.value}: {v.detail}); "
-                    "result cannot be low risk",
-                    source=v.vendor,
-                )
+    by_name = {v.vendor: v for v in vendors}
+    for name, what in REQUIRED_STAGES.items():
+        v = by_name.get(name)
+        if v is None:
+            why = "not enabled"
+        elif v.status in (VendorStatus.failed, VendorStatus.skipped):
+            why = f"{v.status.value}: {v.detail}"
+        else:
+            continue
+        complete = False
+        reasons.append(
+            RiskReason(
+                code="incomplete",
+                points=0,
+                detail=f"{what} did not run ({why}); result cannot be low risk",
+                source=name,
             )
+        )
 
     score = min(100, sum(r.points for r in reasons))
     if hard_stop or score >= MEDIUM_BELOW:

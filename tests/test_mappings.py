@@ -13,12 +13,12 @@ FIX = Path(__file__).resolve().parent.parent / "fixtures"
 
 
 def gleif_record(lei):
-    data = json.loads((FIX / "gleif" / "lei_records.json").read_text())["data"]
+    data = json.loads((FIX / "gleif" / "lei_records.json").read_text(encoding="utf-8"))["data"]
     return next(r for r in data if r["id"] == lei)
 
 
 def ch_raw(number):
-    return json.loads((FIX / "companies_house" / f"{number}.json").read_text())
+    return json.loads((FIX / "companies_house" / f"{number}.json").read_text(encoding="utf-8"))
 
 
 def test_gleif_maps_core_fields():

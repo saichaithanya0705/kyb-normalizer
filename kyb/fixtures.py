@@ -31,9 +31,11 @@ class FixtureTransport(httpx.MockTransport):
         self.root = root
         self.fail = fail or set()
         self.calls: list[str] = []  # host+path of every request, for tests
-        self._gleif = json.loads((root / "gleif" / "lei_records.json").read_text())["data"]
-        self._ch = {p.stem: json.loads(p.read_text()) for p in (root / "companies_house").glob("*.json")}
-        self._os = json.loads((root / "opensanctions" / "entities.json").read_text())["entities"]
+        self._gleif = json.loads((root / "gleif" / "lei_records.json").read_text(encoding="utf-8"))["data"]
+        self._ch = {
+            p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (root / "companies_house").glob("*.json")
+        }
+        self._os = json.loads((root / "opensanctions" / "entities.json").read_text(encoding="utf-8"))["entities"]
         super().__init__(self._handle)
 
     def _handle(self, request: httpx.Request) -> httpx.Response:
