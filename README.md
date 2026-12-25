@@ -88,6 +88,21 @@ tests are meaningful. `KYB_MODE=live` makes real calls; set the keys in `.env`
 (see `.env.example`). A vendor without a key reports `skipped`, it does not fail.
 `KYB_VENDORS` limits which vendors run, e.g. `KYB_VENDORS=gleif` for a keyless live check.
 
+## Verified live against GLEIF
+
+On Dec 25, 2026 the GLEIF adapter was run against the real GLEIF API from a
+Windows PC, with only GLEIF enabled (no API keys):
+
+```bash
+python -m kyb.cli --reg 00445790 --country GB --live --vendors gleif
+```
+
+Result: `gleif` returned `ok` and the mapped profile showed TESCO PLC with
+status `active`. Risk came out `medium` with `complete: false` and
+`hard_stop: false`, as designed: sanctions screening was not enabled, so the
+service will not call the company low risk. Companies House and
+OpenSanctions have not yet been run live (they need API keys).
+
 ## Sample scenarios (synthetic)
 
 | Query | What happens | Result |
@@ -200,9 +215,9 @@ Nothing in the orchestrator, merge or risk code changes.
 
 ## Limitations and next steps
 
-* Live mode was written against each vendor's published API documentation and
-  is exercised in tests only through the simulator; check it against the real
-  endpoints before relying on it.
+* The GLEIF adapter has been checked against the live API (see above). The
+  Companies House and OpenSanctions adapters were written from each vendor's
+  published documentation and are exercised only through the simulator so far.
 * Name matching for company lookups is exact after normalisation; a real
   system needs fuzzy candidate ranking and an analyst review queue.
 * Natural next steps: async job API with callbacks for slow vendors, caching
