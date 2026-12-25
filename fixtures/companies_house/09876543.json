@@ -1,0 +1,102 @@
+{
+  "_note": "SYNTHETIC: fictional companies and people, shaped like the real vendor API responses. Not real data.",
+  "profile": {
+    "company_name": "NORTHWIND ANALYTICS LTD",
+    "company_number": "09876543",
+    "company_status": "active",
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "date_of_creation": "2016-05-12",
+    "sic_codes": [
+      "62020"
+    ],
+    "registered_office_address": {
+      "address_line_1": "21 Clifton Street",
+      "locality": "London",
+      "postal_code": "EC2A 4NE",
+      "country": "England"
+    },
+    "has_insolvency_history": false,
+    "accounts": {
+      "overdue": false
+    },
+    "confirmation_statement": {
+      "overdue": false
+    },
+    "links": {
+      "self": "/company/09876543"
+    }
+  },
+  "officers": {
+    "items": [
+      {
+        "name": "PATEL, Anika",
+        "officer_role": "director",
+        "appointed_on": "2016-05-12",
+        "nationality": "British",
+        "country_of_residence": "United Kingdom",
+        "date_of_birth": {
+          "month": 1,
+          "year": 1980
+        },
+        "links": {
+          "officer": {
+            "appointments": "/officers/demo/appointments"
+          }
+        }
+      },
+      {
+        "name": "OKAFOR, Daniel Chukwuemeka",
+        "officer_role": "director",
+        "appointed_on": "2019-11-01",
+        "nationality": "British",
+        "country_of_residence": "United Kingdom",
+        "date_of_birth": {
+          "month": 1,
+          "year": 1980
+        },
+        "links": {
+          "officer": {
+            "appointments": "/officers/demo/appointments"
+          }
+        }
+      },
+      {
+        "name": "BROWN, Thomas",
+        "officer_role": "director",
+        "appointed_on": "2016-05-12",
+        "nationality": "British",
+        "country_of_residence": "United Kingdom",
+        "date_of_birth": {
+          "month": 1,
+          "year": 1980
+        },
+        "links": {
+          "officer": {
+            "appointments": "/officers/demo/appointments"
+          }
+        },
+        "resigned_on": "2018-06-30"
+      }
+    ],
+    "active_count": 2,
+    "total_results": 3,
+    "kind": "officer-list"
+  },
+  "pscs": {
+    "items": [
+      {
+        "name": "Ms Anika Patel",
+        "kind": "individual-person-with-significant-control",
+        "nationality": "British",
+        "natures_of_control": [
+          "ownership-of-shares-50-to-75-percent",
+          "voting-rights-50-to-75-percent"
+        ],
+        "notified_on": "2016-05-12"
+      }
+    ],
+    "total_results": 1,
+    "kind": "persons-with-significant-control#list"
+  }
+}

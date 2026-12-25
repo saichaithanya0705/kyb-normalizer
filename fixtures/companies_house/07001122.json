@@ -1,0 +1,69 @@
+{
+  "_note": "SYNTHETIC: fictional companies and people, shaped like the real vendor API responses. Not real data.",
+  "profile": {
+    "company_name": "OLD HARBOUR LOGISTICS LIMITED",
+    "company_number": "07001122",
+    "company_status": "dissolved",
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "date_of_creation": "2009-09-01",
+    "sic_codes": [
+      "52290"
+    ],
+    "registered_office_address": {
+      "address_line_1": "9 Quay Road",
+      "locality": "Bristol",
+      "postal_code": "BS1 4QA",
+      "country": "England"
+    },
+    "has_insolvency_history": false,
+    "accounts": {
+      "overdue": false
+    },
+    "confirmation_statement": {
+      "overdue": false
+    },
+    "links": {
+      "self": "/company/07001122"
+    },
+    "date_of_cessation": "2025-07-15"
+  },
+  "officers": {
+    "items": [
+      {
+        "name": "REID, Callum",
+        "officer_role": "director",
+        "appointed_on": "2009-09-01",
+        "nationality": "British",
+        "country_of_residence": "United Kingdom",
+        "date_of_birth": {
+          "month": 1,
+          "year": 1980
+        },
+        "links": {
+          "officer": {
+            "appointments": "/officers/demo/appointments"
+          }
+        }
+      }
+    ],
+    "active_count": 1,
+    "total_results": 1,
+    "kind": "officer-list"
+  },
+  "pscs": {
+    "items": [
+      {
+        "name": "Mr Callum Reid",
+        "kind": "individual-person-with-significant-control",
+        "nationality": "British",
+        "natures_of_control": [
+          "ownership-of-shares-75-to-100-percent"
+        ],
+        "notified_on": "2016-04-06"
+      }
+    ],
+    "total_results": 1,
+    "kind": "persons-with-significant-control#list"
+  }
+}

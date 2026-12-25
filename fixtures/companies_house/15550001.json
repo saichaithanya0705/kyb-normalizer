@@ -1,0 +1,59 @@
+{
+  "_note": "SYNTHETIC: fictional companies and people, shaped like the real vendor API responses. Not real data.",
+  "profile": {
+    "company_name": "KESTREL ROBOTICS LTD",
+    "company_number": "15550001",
+    "company_status": "active",
+    "type": "ltd",
+    "jurisdiction": "england-wales",
+    "date_of_creation": "2026-08-03",
+    "sic_codes": [
+      "28990",
+      "72190"
+    ],
+    "registered_office_address": {
+      "address_line_1": "3 Hills Road",
+      "locality": "Cambridge",
+      "postal_code": "CB2 1JP",
+      "country": "England"
+    },
+    "has_insolvency_history": false,
+    "accounts": {
+      "overdue": false
+    },
+    "confirmation_statement": {
+      "overdue": false
+    },
+    "links": {
+      "self": "/company/15550001"
+    }
+  },
+  "officers": {
+    "items": [
+      {
+        "name": "MEHTA, Rahul",
+        "officer_role": "director",
+        "appointed_on": "2026-08-03",
+        "nationality": "Indian",
+        "country_of_residence": "United Kingdom",
+        "date_of_birth": {
+          "month": 1,
+          "year": 1980
+        },
+        "links": {
+          "officer": {
+            "appointments": "/officers/demo/appointments"
+          }
+        }
+      }
+    ],
+    "active_count": 1,
+    "total_results": 1,
+    "kind": "officer-list"
+  },
+  "pscs": {
+    "items": [],
+    "total_results": 0,
+    "kind": "persons-with-significant-control#list"
+  }
+}

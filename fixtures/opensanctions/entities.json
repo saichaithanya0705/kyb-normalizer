@@ -1,0 +1,64 @@
+{
+  "_note": "SYNTHETIC: fictional companies and people, shaped like the real vendor API responses. Not real data.",
+  "entities": [
+    {
+      "id": "demo-sanction-volkov",
+      "caption": "Igor Petrovich Volkov",
+      "schema": "Person",
+      "datasets": [
+        "gb_hmt_sanctions",
+        "eu_fsf"
+      ],
+      "properties": {
+        "name": [
+          "Igor Petrovich Volkov",
+          "Igor Volkov"
+        ],
+        "topics": [
+          "sanction"
+        ],
+        "nationality": [
+          "cy"
+        ]
+      }
+    },
+    {
+      "id": "demo-pep-mehta",
+      "caption": "Rahul Mehta",
+      "schema": "Person",
+      "datasets": [
+        "wd_peps"
+      ],
+      "properties": {
+        "name": [
+          "Rahul Mehta"
+        ],
+        "topics": [
+          "role.pep"
+        ],
+        "position": [
+          "Member of a regional legislative assembly"
+        ]
+      }
+    },
+    {
+      "id": "demo-company-borealis-cy",
+      "caption": "Borealis Holdings (Cyprus) Limited",
+      "schema": "Company",
+      "datasets": [
+        "gb_hmt_sanctions"
+      ],
+      "properties": {
+        "name": [
+          "Borealis Holdings (Cyprus) Limited"
+        ],
+        "topics": [
+          "sanction"
+        ],
+        "jurisdiction": [
+          "cy"
+        ]
+      }
+    }
+  ]
+}

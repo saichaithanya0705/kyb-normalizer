@@ -1,0 +1,281 @@
+{
+  "_note": "SYNTHETIC: fictional companies and people, shaped like the real vendor API responses. Not real data.",
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "984500DEMO0NORTHW001",
+      "attributes": {
+        "lei": "984500DEMO0NORTHW001",
+        "entity": {
+          "legalName": {
+            "name": "Northwind Analytics Limited",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "21 Clifton Street"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "LONDON",
+            "region": null,
+            "country": "GB",
+            "postalCode": "EC2A 4NE"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "21 Clifton Street"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "LONDON",
+            "region": null,
+            "country": "GB",
+            "postalCode": "EC2A 4NE"
+          },
+          "registeredAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "registeredAs": "09876543",
+          "jurisdiction": "GB",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "H0PO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2016-05-12T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-03-01T09:00:00Z",
+          "lastUpdateDate": "2025-02-10T08:00:00Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2026-03-01T09:00:00Z",
+          "managingLou": "984500DEMOLOU0000000",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "validatedAs": "09876543",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "spglobal": null,
+        "conformityFlag": null
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/984500DEMO0NORTHW001"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "984500DEMO0BOREAL002",
+      "attributes": {
+        "lei": "984500DEMO0BOREAL002",
+        "entity": {
+          "legalName": {
+            "name": "Borealis Trade Solutions Ltd",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "4 Portland Street"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MANCHESTER",
+            "region": null,
+            "country": "GB",
+            "postalCode": "M1 1AE"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "4 Portland Street"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MANCHESTER",
+            "region": null,
+            "country": "GB",
+            "postalCode": "M1 1AE"
+          },
+          "registeredAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "registeredAs": "11223344",
+          "jurisdiction": "GB",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "H0PO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2019-02-18T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-03-01T09:00:00Z",
+          "lastUpdateDate": "2025-02-10T08:00:00Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2026-03-01T09:00:00Z",
+          "managingLou": "984500DEMOLOU0000000",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "validatedAs": "11223344",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "spglobal": null,
+        "conformityFlag": null
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/984500DEMO0BOREAL002"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "984500DEMO0OLDHAR003",
+      "attributes": {
+        "lei": "984500DEMO0OLDHAR003",
+        "entity": {
+          "legalName": {
+            "name": "Old Harbour Logistics Limited",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "9 Quay Road"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BRISTOL",
+            "region": null,
+            "country": "GB",
+            "postalCode": "BS1 4QA"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "9 Quay Road"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "BRISTOL",
+            "region": null,
+            "country": "GB",
+            "postalCode": "BS1 4QA"
+          },
+          "registeredAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "registeredAs": "07001122",
+          "jurisdiction": "GB",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "H0PO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2009-09-01T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-03-01T09:00:00Z",
+          "lastUpdateDate": "2025-02-10T08:00:00Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2026-03-01T09:00:00Z",
+          "managingLou": "984500DEMOLOU0000000",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "validatedAs": "07001122",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "spglobal": null,
+        "conformityFlag": null
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/984500DEMO0OLDHAR003"
+      }
+    }
+  ]
+}

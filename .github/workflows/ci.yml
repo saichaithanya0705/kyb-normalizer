@@ -1,0 +1,38 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: pytest -q
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t kyb-normalizer .
+      - name: smoke test the container
+        run: |
+          docker run -d -p 8000:8000 --name kyb kyb-normalizer
+          for i in $(seq 1 20); do curl -fs localhost:8000/healthz && break; sleep 1; done
+          curl -fs -X POST localhost:8000/v1/kyb/check \
+            -H 'content-type: application/json' \
+            -d '{"name": "Borealis Trade Solutions", "country": "GB"}' | tee out.json
+          python3 -c "import json; r = json.load(open('out.json')); assert r['risk']['hard_stop'] is True"
